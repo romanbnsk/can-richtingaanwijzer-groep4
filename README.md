@@ -61,4 +61,4 @@ Eerdere versies staan in `oude_versies`.
   (https://github.com/dkroeske/AVD-E-DIG-2023) in de versie van de klas.
 - `can_matrix.h` bevat de klasafspraken van D. van der Zande
   (https://github.com/dannyvanderzande/Canbus-Basis), versie 2.0.
-- - Claude (Anthropic) en ChatGPT (OpenAI) zijn als hulpmiddel gebruikt bij de code.
+- Claude (Anthropic) en ChatGPT (OpenAI) zijn als hulpmiddel gebruikt bij de code.
