@@ -1,0 +1,6 @@
+#pragma once
+#include "protocol.h"
+// Stuurt de lichtstand op 0x111 en luistert naar Ian op 0x211.
+#define NAAM "Roman_zender"
+#define ZENDER 1
+#define TERUGMELDING 0
